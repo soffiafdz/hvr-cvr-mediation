@@ -45,3 +45,4 @@ _freeze/
 .envrc
 .Renviron
 
+# Local editor/tool config
